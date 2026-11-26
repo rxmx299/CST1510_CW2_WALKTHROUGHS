@@ -1,0 +1,2 @@
+alice,$2b$12$719koODuZhl5gPYaQ/BSaeS1nyvtpKeXRMt/WukMDVu0kuH5TB2q6
+rama,$2b$12$cVypkYUaNc5/0jsWqVG2W.MiOy8FpRbwd7lbXjKDQw5wXWKwA/TmS
